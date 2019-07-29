@@ -1,6 +1,6 @@
-Welcome to the minimega-virtlab wiki!
+Welcome to the minimega-cyberlab wiki!
 
-Here,I will outline how to set up your own home CyberLab. This guide will go through how to install minimega, pfSense and a couple of other virtual machines on their own network. Depending on your use case, you might want to install different virtual machines, but this will help you get started on segmenting a network.
+Here, I will outline how to set up your own home CyberLab. This guide will go through how to install minimega, pfSense and a couple of other virtual machines on their own network. Depending on your use case, you might want to install different virtual machines, but this will help you get started on segmenting a network.
 
 As we get more in depth, I will post how to configure OpenVPN on pfSense to have access to your home CyberLab from anywhere. 
 
